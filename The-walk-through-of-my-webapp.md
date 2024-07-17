@@ -1,4 +1,3 @@
-# the walk through of my webapp
  
 ![mokup](https://github.com/user-attachments/assets/dde7941b-6cd8-433b-85be-8625560517a9)
 
